@@ -23,20 +23,12 @@ document.addEventListener("DOMContentLoaded", () => {
 
   document.querySelectorAll("[data-year]").forEach((el) => (el.textContent = new Date().getFullYear()));
 
-  // Booking page: Calendly loads only when the visitor chooses to open it (cookie consent)
-  const load = document.getElementById("calendly-load");
-  if (load) {
-    load.addEventListener("click", () => {
-      const slot = document.getElementById("calendly-slot");
-      const widget = document.createElement("div");
-      widget.className = "calendly-inline-widget";
-      widget.setAttribute("data-url", "https://calendly.com/nexgenai/discovery-call?primary_color=1f4fd8");
-      slot.replaceWith(widget);
-      const s = document.createElement("script");
-      s.src = "https://assets.calendly.com/assets/external/widget.js";
-      s.async = true;
-      document.body.appendChild(s);
-    });
+  // Booking page: the Calendly calendar loads straight away
+  if (document.getElementById("calendly-widget")) {
+    const s = document.createElement("script");
+    s.src = "https://assets.calendly.com/assets/external/widget.js";
+    s.async = true;
+    document.body.appendChild(s);
   }
 
   // Gentle fade-in as each section scrolls into view (Emil Kowalski: ease-out, short, once).

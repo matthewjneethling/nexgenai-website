@@ -588,3 +588,5 @@ a:focus-visible, button:focus-visible, summary:focus-visible { outline: 2px soli
 .card p { line-height: 1.55; }
 .road-step { padding-bottom: 24px; }
 .sr-only + .service { border-top: 0; padding-top: 0; }
+.calendly-slot { align-self: start; }
+.calendly-slot .calendly-alt { margin-top: 14px; }
