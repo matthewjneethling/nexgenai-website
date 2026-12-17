@@ -1,3 +1,8 @@
+// Anti-clickjacking: if another site loads this page inside a frame, break out of it
+if (window.top !== window.self) {
+  try { window.top.location.replace(window.location.href); } catch (e) { document.documentElement.textContent = ""; }
+}
+
 // Mobile menu, footer year and the Calendly loader (no inline scripts, so the
 // security policy can block any script that is not from this site or Calendly)
 document.addEventListener("DOMContentLoaded", () => {
