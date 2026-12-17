@@ -594,3 +594,18 @@ a:focus-visible, button:focus-visible, summary:focus-visible { outline: 2px soli
 .calendly-slot { width: 100%; max-width: 600px; }
 .calendly-slot .calendly-inline-widget { height: 640px; }
 @media (max-width: 720px) { .calendly-slot { max-width: none; } .calendly-slot .calendly-inline-widget { height: 660px; } }
+
+/* ===== 17 Dec 2026: "AI drafts, you approve" homepage ===== */
+.flow-steps { list-style: none; margin-top: 32px; display: grid; gap: 24px; }
+.flow-steps li { display: grid; grid-template-columns: 36px 1fr; gap: 18px; align-items: start; }
+.flow-steps h3 { font-size: 1.1rem; color: #fff; padding-top: 6px; }
+.flow-steps p { color: #c9d3e6; margin-top: 4px; font-size: 0.98rem; }
+.approve-mock { box-shadow: 0 24px 48px -24px rgba(0,0,0,.45); }
+.approve-actions { display: flex; flex-wrap: wrap; gap: 10px; padding-top: 18px; border-top: 1px solid var(--line); }
+.approve-actions .btn { pointer-events: none; }
+.approve-actions .btn-ghost { color: var(--navy); border-color: var(--line); }
+.task-card { border-top: 3px solid var(--gold); }
+.task-card p { color: var(--ink-soft); margin-top: 8px; font-size: 0.95rem; }
+.industry-card { padding-top: 18px; padding-bottom: 18px; }
+.industry-card h3 { font-size: 1.02rem; }
+.section-soft .split h2 { color: #fff; }
