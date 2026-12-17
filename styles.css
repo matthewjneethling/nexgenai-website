@@ -687,3 +687,5 @@ a:focus-visible, button:focus-visible, summary:focus-visible { outline: 2px soli
 .qd-block { margin-top: 10px; background: var(--tint); border-radius: 12px; padding: 12px 16px; }
 .qd-sum { margin-top: 16px; padding: 14px 16px 0; }
 .quote-doc .approve-actions { padding: 18px 16px 4px; }
+/* Quote: every item in the same font and colour as Client and Job */
+.qd-item { color: var(--navy); font-weight: 600; }
