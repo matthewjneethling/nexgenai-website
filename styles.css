@@ -641,3 +641,18 @@ a:focus-visible, button:focus-visible, summary:focus-visible { outline: 2px soli
   .flow-row::before { display: none; }
 }
 @media (max-width: 560px) { .flow-row { grid-template-columns: 1fr; } }
+/* Hero quote document (17 Dec 2026) */
+.quote-doc { background: #fff; border: 1px solid var(--line); border-top: 4px solid var(--navy); border-radius: var(--radius); padding: 28px; box-shadow: 0 24px 48px -28px rgba(11,31,58,.45); font-size: 0.92rem; }
+.qd-head { display: flex; justify-content: space-between; align-items: flex-start; gap: 12px; }
+.qd-title { font-family: "Manrope", sans-serif; font-weight: 800; font-size: 1.3rem; color: var(--navy); letter-spacing: 0.02em; text-transform: uppercase; }
+.qd-no { color: var(--muted); font-size: 0.8rem; margin-top: 2px; }
+.qd-badge { font-size: 0.75rem; font-weight: 700; color: var(--navy); background: #f7efd2; border: 1px solid var(--gold); padding: 4px 10px; border-radius: 99px; white-space: nowrap; }
+.qd-job { margin: 20px 0 8px; padding-top: 16px; border-top: 2px solid var(--gold); }
+.qd-job b { display: block; color: var(--navy); }
+.qd-job small { color: var(--muted); }
+.qd-lines { width: 100%; border-collapse: collapse; margin-top: 8px; }
+.qd-lines td { padding: 9px 0; border-bottom: 1px solid var(--line); color: var(--ink-soft); }
+.qd-lines td:last-child { text-align: right; white-space: nowrap; color: var(--navy); font-variant-numeric: tabular-nums; }
+.qd-total td { border-bottom: 0; padding-top: 12px; font-weight: 800; color: var(--navy) !important; font-size: 1rem; }
+.qd-note { color: var(--muted); font-size: 0.8rem; margin: 10px 0 16px; }
+.quote-doc .approve-actions { border-top: 1px solid var(--line); }
