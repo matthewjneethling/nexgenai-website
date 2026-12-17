@@ -590,3 +590,7 @@ a:focus-visible, button:focus-visible, summary:focus-visible { outline: 2px soli
 .sr-only + .service { border-top: 0; padding-top: 0; }
 .calendly-slot { align-self: start; }
 .calendly-slot .calendly-alt { margin-top: 14px; }
+/* Booking calendar sized to the page (17 Dec 2026) */
+.calendly-slot { width: 100%; max-width: 600px; }
+.calendly-slot .calendly-inline-widget { height: 640px; }
+@media (max-width: 720px) { .calendly-slot { max-width: none; } .calendly-slot .calendly-inline-widget { height: 660px; } }
