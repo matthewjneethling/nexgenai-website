@@ -678,3 +678,12 @@ a:focus-visible, button:focus-visible, summary:focus-visible { outline: 2px soli
 .qd-item span:last-child, .qd-sum span:last-child { font-variant-numeric: tabular-nums; white-space: nowrap; color: var(--navy); }
 .qd-sum { display: flex; justify-content: space-between; margin-top: 22px; padding-top: 14px; border-top: 1px solid var(--line); font-family: "Manrope", sans-serif; font-weight: 800; font-size: 1.1rem; color: var(--navy); }
 .quote-doc .approve-actions { border-top: 0; padding-top: 22px; }
+/* Quote v4: rounded blocks (17 Dec 2026) */
+.quote-doc { padding: 20px; }
+.quote-doc .qd-head { background: var(--navy); border-radius: 12px; padding: 18px 20px; margin-bottom: 0; align-items: center; }
+.quote-doc .qd-title { color: #fff; }
+.quote-doc .qd-no { color: #c9d3e6; }
+.quote-doc .qd-badge { background: rgba(201,162,39,.16); color: #f3dc8a; border-color: var(--gold); }
+.qd-block { margin-top: 10px; background: var(--tint); border-radius: 12px; padding: 12px 16px; }
+.qd-sum { margin-top: 16px; padding: 14px 16px 0; }
+.quote-doc .approve-actions { padding: 18px 16px 4px; }
