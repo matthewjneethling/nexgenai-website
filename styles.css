@@ -690,3 +690,13 @@ a:focus-visible, button:focus-visible, summary:focus-visible { outline: 2px soli
 /* Quote: every item in the same font and colour as Client and Job */
 .qd-item { color: var(--navy); font-weight: 600; }
 .quote-intro { font-size: 0.85rem; font-weight: 700; letter-spacing: 0.06em; text-transform: uppercase; color: var(--gold-text); margin: 0 0 12px 4px; }
+/* Even line breaks everywhere (17 Dec 2026) */
+h1, h2, h3, .eyebrow, .quote-intro, .phase-label h3, .cta-band h2 { text-wrap: balance; }
+p, li, .lead { text-wrap: pretty; }
+.hero h1 em { display: block; }
+.quote-intro { letter-spacing: 0.04em; font-size: 0.8rem; }
+/* Keep the headline's two parts and the quote intro on one line each where there is room */
+.hero-split h1 { font-size: clamp(2rem, 3.7vw, 3.1rem); }
+@media (min-width: 561px) { .hero h1 em { white-space: nowrap; } }
+@media (min-width: 961px) { .quote-intro { white-space: nowrap; font-size: 0.74rem; letter-spacing: 0.03em; } }
+@media (max-width: 560px) { .hero-split h1 { font-size: 1.72rem; } .hero h1 em { white-space: nowrap; } }
