@@ -656,3 +656,15 @@ a:focus-visible, button:focus-visible, summary:focus-visible { outline: 2px soli
 .qd-total td { border-bottom: 0; padding-top: 12px; font-weight: 800; color: var(--navy) !important; font-size: 1rem; }
 .qd-note { color: var(--muted); font-size: 0.8rem; margin: 10px 0 16px; }
 .quote-doc .approve-actions { border-top: 1px solid var(--line); }
+/* Quote v2: headings, columns and groups */
+.qd-meta { margin: 18px 0 6px; padding-top: 14px; border-top: 2px solid var(--gold); display: grid; gap: 6px; }
+.qd-meta div { display: grid; grid-template-columns: 64px 1fr; gap: 10px; }
+.qd-meta dt { font-size: 0.72rem; font-weight: 700; letter-spacing: 0.08em; text-transform: uppercase; color: var(--gold-text); padding-top: 2px; }
+.qd-meta dd { color: var(--navy); font-weight: 600; }
+.qd-lines thead th { font-size: 0.72rem; font-weight: 700; letter-spacing: 0.08em; text-transform: uppercase; color: #fff; background: var(--navy); padding: 8px 10px; text-align: left; }
+.qd-lines thead th:nth-child(2), .qd-lines td:nth-child(2) { text-align: center; width: 48px; }
+.qd-lines thead th:last-child { text-align: right; }
+.qd-lines td { padding: 8px 10px; }
+.qd-lines .qd-group td { background: var(--tint); color: var(--navy); font-weight: 700; font-size: 0.8rem; padding: 6px 10px; text-align: left !important; }
+.qd-lines tfoot td { border-top: 2px solid var(--navy); }
+.qd-lines .qd-total td:first-child { text-align: left; }

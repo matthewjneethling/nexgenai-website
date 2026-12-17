@@ -10,7 +10,7 @@
   <link rel="preload" href="assets/fonts/inter-latin-1ab1ad.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="stylesheet" href="assets/fonts.css">
   <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
-  <link rel="stylesheet" href="styles.css?v=40">
+  <link rel="stylesheet" href="styles.css?v=41">
   <script src="main.js?v=6" defer></script>
   <link rel="canonical" href="https://nexgenai.co.za/">
     <meta name="robots" content="index, follow, max-image-preview:large">
@@ -59,13 +59,21 @@
         <div><div class="qd-title">Quote</div><div class="qd-no">Q-2026-0142 · 17 December 2026</div></div>
         <span class="qd-badge">Prepared by AI</span>
       </div>
-      <div class="qd-job"><b>Cold room repair</b><small>Compressor replacement · Cold storage facility, Cape Town</small></div>
+      <dl class="qd-meta">
+        <div><dt>Client</dt><dd>Cold storage facility, Cape Town</dd></div>
+        <div><dt>Job</dt><dd>Cold room repair: compressor replacement</dd></div>
+      </dl>
       <table class="qd-lines">
-        <tr><td>Call-out and fault-finding</td><td>R 950</td></tr>
-        <tr><td>Labour, 6 hours</td><td>R 4 200</td></tr>
-        <tr><td>Compressor unit</td><td>R 18 500</td></tr>
-        <tr><td>Refrigerant and sundries</td><td>R 1 350</td></tr>
-        <tr class="qd-total"><td>Total</td><td>R 25 000</td></tr>
+        <thead><tr><th>Description</th><th>Qty</th><th>Amount</th></tr></thead>
+        <tbody>
+          <tr class="qd-group"><td colspan="3">Labour</td></tr>
+          <tr><td>Call-out and fault-finding</td><td>1</td><td>R 950</td></tr>
+          <tr><td>Technician, compressor replacement</td><td>6 h</td><td>R 4 200</td></tr>
+          <tr class="qd-group"><td colspan="3">Parts and materials</td></tr>
+          <tr><td>Compressor unit</td><td>1</td><td>R 18 500</td></tr>
+          <tr><td>Refrigerant and sundries</td><td>1</td><td>R 1 350</td></tr>
+        </tbody>
+        <tfoot><tr class="qd-total"><td colspan="2">Total</td><td>R 25 000</td></tr></tfoot>
       </table>
       <p class="qd-note">Prepared from the site notes and your price list.</p>
       <div class="approve-actions"><span class="btn btn-primary btn-sm">Approve and send</span><span class="btn btn-ghost btn-sm">Make changes</span></div>
