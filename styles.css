@@ -749,3 +749,30 @@ p, li, .lead { text-wrap: pretty; }
 .quote-doc .approve-actions { padding: 14px 16px 2px; }
 .quote-intro { margin-bottom: 10px; }
 @media (max-width: 960px) { .hero-split { padding: 48px 0 72px; } }
+
+/* ===== Phone polish (18 Dec 2026) — phones only, desktop unchanged ===== */
+@media (max-width: 720px) {
+  /* Equal, full-width buttons */
+  .hero .btn-row, .cta-band .btn-row, section .btn-row { flex-direction: column; align-items: stretch; gap: 12px; }
+  .hero .btn-row .btn, .cta-band .btn-row .btn, section .btn-row .btn { width: 100%; justify-content: center; text-align: center; }
+  /* Smaller WhatsApp bubble, clear of the text */
+  .wa-float { width: 46px; height: 46px; right: 12px; bottom: 14px; box-shadow: 0 6px 16px -6px rgba(0,0,0,.4); }
+  .wa-float svg { width: 24px; height: 24px; }
+  /* Tighter spacing */
+  section { padding: 56px 0; }
+  .section-head { margin-bottom: 32px; }
+  .card { padding: 22px 20px; }
+  .gain-card, .step-card { padding: 24px 22px; }
+  .gain-card .ticks li { margin: 8px 0; }
+  .step-card .ticks li { margin: 8px 0; }
+  .future-card { margin-top: 16px; }
+  .cta-band { padding: 44px 24px; }
+  .page-hero { padding: 64px 0 40px; }
+}
+@media (max-width: 560px) {
+  /* Slightly smaller headings */
+  h2 { font-size: 1.55rem; }
+  .page-hero h1 { font-size: 2rem; }
+  .gain-card h3 { font-size: 1.35rem; }
+  .step-card h3 { font-size: 1.2rem; }
+}
