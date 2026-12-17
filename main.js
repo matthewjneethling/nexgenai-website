@@ -54,15 +54,4 @@ document.addEventListener("DOMContentLoaded", () => {
     });
   }
 
-  // Phone "Book a call" bar: appears once the page's own booking button has scrolled out of view
-  const bar = document.querySelector(".mobile-cta");
-  if (bar) {
-    const firstBtn = document.querySelector("main .btn-primary");
-    if (firstBtn && "IntersectionObserver" in window) {
-      new IntersectionObserver(([e]) => bar.classList.toggle("show", !e.isIntersecting && e.boundingClientRect.top < 0))
-        .observe(firstBtn);
-    } else {
-      bar.classList.add("show");
-    }
-  }
 });
