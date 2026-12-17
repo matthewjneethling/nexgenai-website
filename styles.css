@@ -515,3 +515,68 @@ section[id] { scroll-margin-top: 80px; }
 a:focus-visible, button:focus-visible, summary:focus-visible { outline: 2px solid #7d9cff; outline-offset: 3px; border-radius: 6px; }
 .pt-0 { padding-top: 0; }
 .sec-how-line { border-top: 1px solid var(--line); }
+
+/* ===================================================================
+   NexGen AI house theme (17 Dec 2026): navy, white, blue, a little gold
+   Navy #0B1F3A for dark bands, header, footer and headings; white pages;
+   blue #1f4fd8 for buttons and links; gold #C9A227 for thin rules and
+   small accents (gold text on white uses the darker #8C6D12 to stay readable)
+   =================================================================== */
+:root {
+  --navy: #0B1F3A; --navy-line: #22385c; --gold: #C9A227; --gold-text: #8C6D12; --tint: #eef2f9;
+  --ink: #0B1F3A; --gray-band: #0B1F3A; --gray-band-line: #22385c; --accent-tint: #eef2f9; --bg-soft: #eef2f9;
+}
+/* Gold eyebrows: darker gold on white, true gold on navy */
+.eyebrow { color: var(--gold-text); }
+.section-soft .eyebrow, .cta-band .eyebrow { color: var(--gold); }
+/* The thin gold rule under every page title and section heading */
+.page-hero h1::after, .section-head h2::after, .split > div > h2::after, .prose h2::after, .cta-band h2::after {
+  content: ""; display: block; width: 56px; height: 3px; border-radius: 2px; background: var(--gold); margin-top: 18px;
+}
+.cta-band h2::after { margin-left: auto; margin-right: auto; }
+.prose h2.h2-gap { margin-bottom: 28px; }
+/* Hero */
+.hero-slogan { color: var(--gold-text); }
+/* Header: navy, with a gold underline on the current page */
+.site-header { background: var(--navy); border-bottom-color: var(--navy-line); }
+.site-header .nav-links a.active:not(.btn) { color: #fff; box-shadow: inset 0 -2px 0 var(--gold); }
+@media (max-width: 720px) { .site-header .nav-links { background: var(--navy); border-bottom-color: var(--navy-line); } .site-header .nav-links a.active:not(.btn) { box-shadow: none; color: var(--gold); } }
+/* Navy bands */
+.section-soft { background: var(--navy); }
+.section-soft .section-head p, .section-soft .lead, .section-soft .section-note, .section-soft .phase-label p, .section-soft .road-step p, .section-soft .faq details p { color: #c9d3e6; }
+.section-soft .phase-label span { color: var(--gold); }
+.section-soft .road-steps::before { background: var(--navy-line); }
+.section-soft .road-dot { background: var(--gold); color: var(--navy); }
+.section-soft .rm-step-opt .road-dot { background: var(--navy); color: #fff; border: 2px solid var(--gold); }
+.section-soft .faq summary::after { color: var(--gold); }
+.section-soft .faq details { border-color: var(--navy-line); }
+/* White sections: blue road dots stay, cards keep a navy heading */
+.card h3 { color: var(--navy); }
+.card { border-top: 3px solid transparent; }
+.industry-card { border-top-color: var(--gold); }
+/* Report example */
+.report-mock .rm-title { color: var(--navy); }
+.report-mock .rm-title::after { content: ""; display: block; width: 40px; height: 2px; background: var(--gold); margin-top: 10px; }
+.rm-tag { color: var(--navy); background: var(--tint); }
+/* Services */
+.service-label .step { color: var(--gold-text); }
+.service-label .badge { background: var(--navy); }
+.service-label h3 { color: var(--navy); }
+/* Call-to-action box: navy with a gold top line */
+.cta-band { background: var(--navy); border-top: 4px solid var(--gold); }
+.cta-band p { color: #c9d3e6; }
+.cta-band .btn-ghost { border-color: #4a5f82; }
+/* Contact cards on navy */
+.contact-card { background: var(--navy); border-color: var(--navy); }
+.contact-card .label { color: var(--gold); }
+.contact-card .hint { color: #7d9cff; }
+.contact-card:hover { border-color: var(--gold); }
+/* Footer: navy, gold top line, gold column headings */
+.site-footer { background: var(--navy); border-top: 3px solid var(--gold); }
+.fcol h4 { color: var(--gold); }
+.site-footer .footer-bottom { border-top-color: var(--navy-line); }
+.ficon { stroke: var(--gold); }
+/* Focus ring in gold, visible on navy and on white */
+a:focus-visible, button:focus-visible, summary:focus-visible { outline: 2px solid var(--gold); outline-offset: 3px; }
+/* Legal pages: gold rule under section headings */
+.legal h2::after, .legal-body h2::after { content: ""; display: block; width: 40px; height: 2px; background: var(--gold); margin-top: 10px; }
