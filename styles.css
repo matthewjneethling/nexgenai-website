@@ -609,3 +609,35 @@ a:focus-visible, button:focus-visible, summary:focus-visible { outline: 2px soli
 .industry-card { padding-top: 18px; padding-bottom: 18px; }
 .industry-card h3 { font-size: 1.02rem; }
 .section-soft .split h2 { color: #fff; }
+
+/* ===== 17 Dec 2026 v3 homepage: built from Matthew's list ===== */
+.hero-split { padding: 104px 0 96px; }
+.hero-split .split { grid-template-columns: 1.15fr 0.85fr; gap: 56px; align-items: center; }
+.hero-split h1 { font-size: clamp(2.2rem, 4.4vw, 3.4rem); max-width: 620px; }
+.hero-split .lead { max-width: 560px; }
+.approve-mock, .gain-mock { box-shadow: 0 24px 48px -28px rgba(11,31,58,.45); }
+/* Four-step flow in one row */
+.flow-row { list-style: none; display: grid; grid-template-columns: repeat(4, 1fr); gap: 32px; position: relative; }
+.flow-row::before { content: ""; position: absolute; top: 18px; left: 18px; right: 18px; height: 2px; background: var(--line); z-index: 0; }
+.flow-row li { position: relative; z-index: 1; }
+.flow-row .road-dot { margin-bottom: 18px; }
+.flow-row h3 { font-size: 1.1rem; color: var(--navy); }
+.flow-row p { color: var(--ink-soft); margin-top: 6px; font-size: 0.97rem; }
+/* Three steps */
+.step-cards { align-items: stretch; }
+.step-card { padding: 32px 28px; border-top: 3px solid var(--gold); }
+.step-num { display: inline-block; font-size: 0.78rem; font-weight: 700; letter-spacing: 0.1em; text-transform: uppercase; color: var(--gold-text); }
+.step-card h3 { font-size: 1.3rem; margin-top: 10px; }
+.step-name { color: var(--accent); font-weight: 600; font-size: 0.92rem; margin-top: 4px; }
+.step-card .ticks li { font-size: 0.95rem; }
+/* Contractor types */
+.type-card { padding: 22px 24px; border-left: 3px solid var(--gold); }
+.type-card h3 { font-size: 1.05rem; }
+/* Tool cards: three each */
+.tool-card .tool-list li { margin: 6px 0; }
+@media (max-width: 960px) {
+  .hero-split .split { grid-template-columns: 1fr; gap: 48px; }
+  .flow-row { grid-template-columns: 1fr 1fr; gap: 28px; }
+  .flow-row::before { display: none; }
+}
+@media (max-width: 560px) { .flow-row { grid-template-columns: 1fr; } }
