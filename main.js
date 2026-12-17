@@ -38,4 +38,22 @@ document.addEventListener("DOMContentLoaded", () => {
       document.body.appendChild(s);
     });
   }
+
+  // Gentle fade-in as each section scrolls into view (Emil Kowalski: ease-out, short, once).
+  // Skipped for visitors who turn animations off; without JavaScript everything simply shows.
+  const reduce = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+  if (!reduce && "IntersectionObserver" in window) {
+    const items = document.querySelectorAll("main > section:not(.hero):not(.page-hero) .wrap");
+    const io = new IntersectionObserver((entries) => {
+      entries.forEach((e) => {
+        if (e.isIntersecting) { e.target.classList.add("is-in"); io.unobserve(e.target); }
+      });
+    }, { rootMargin: "0px 0px -8% 0px", threshold: 0.05 });
+    items.forEach((el) => {
+      const r = el.getBoundingClientRect();
+      if (r.top < window.innerHeight) return; // already on screen: never hide it
+      el.classList.add("reveal");
+      io.observe(el);
+    });
+  }
 });
