@@ -689,3 +689,4 @@ a:focus-visible, button:focus-visible, summary:focus-visible { outline: 2px soli
 .quote-doc .approve-actions { padding: 18px 16px 4px; }
 /* Quote: every item in the same font and colour as Client and Job */
 .qd-item { color: var(--navy); font-weight: 600; }
+.quote-intro { font-size: 0.85rem; font-weight: 700; letter-spacing: 0.06em; text-transform: uppercase; color: var(--gold-text); margin: 0 0 12px 4px; }
