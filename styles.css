@@ -714,3 +714,5 @@ p, li, .lead { text-wrap: pretty; }
 .step-card .step-name { color: var(--ink-soft); font-weight: 600; font-size: 1rem; margin-top: 6px; }
 /* Future projects card under the three steps */
 .future-card { margin-top: 24px; }
+/* Trade cards: two per row on phones (final checks, 18 Dec 2026) */
+@media (max-width: 720px) { .type-grid { grid-template-columns: 1fr 1fr; gap: 12px; } .type-card { padding: 16px 14px; } .type-card h3 { font-size: 0.95rem; } }
