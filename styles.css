@@ -740,3 +740,12 @@ p, li, .lead { text-wrap: pretty; }
 @media (max-width: 720px) { .book-v3 .calendly-alt { text-align: left; } }
 /* Page tops: the line under the heading as wide as the heading (18 Dec 2026) */
 .page-hero p.lead { max-width: none; }
+/* Hero sits higher so the whole quote is in view on load (18 Dec 2026) */
+.hero-split { padding: 44px 0 80px; }
+.quote-doc { padding: 18px; }
+.quote-doc .qd-head { padding: 14px 18px; }
+.qd-block { margin-top: 8px; padding: 10px 16px; }
+.qd-sum { margin-top: 12px; padding-top: 12px; }
+.quote-doc .approve-actions { padding: 14px 16px 2px; }
+.quote-intro { margin-bottom: 10px; }
+@media (max-width: 960px) { .hero-split { padding: 48px 0 72px; } }
