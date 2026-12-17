@@ -668,3 +668,13 @@ a:focus-visible, button:focus-visible, summary:focus-visible { outline: 2px soli
 .qd-lines .qd-group td { background: var(--tint); color: var(--navy); font-weight: 700; font-size: 0.8rem; padding: 6px 10px; text-align: left !important; }
 .qd-lines tfoot td { border-top: 2px solid var(--navy); }
 .qd-lines .qd-total td:first-child { text-align: left; }
+/* Quote v3: clean, label above value, no lines (17 Dec 2026) */
+.quote-doc { border-top: 1px solid var(--line); padding: 32px; }
+.quote-doc .qd-head { margin-bottom: 8px; }
+.qd-block { margin-top: 18px; }
+.qd-label { font-size: 0.72rem; font-weight: 700; letter-spacing: 0.1em; text-transform: uppercase; color: var(--gold-text); margin-bottom: 4px; }
+.qd-value { color: var(--navy); font-weight: 600; }
+.qd-item { display: flex; justify-content: space-between; gap: 16px; color: var(--ink-soft); padding: 2px 0; }
+.qd-item span:last-child, .qd-sum span:last-child { font-variant-numeric: tabular-nums; white-space: nowrap; color: var(--navy); }
+.qd-sum { display: flex; justify-content: space-between; margin-top: 22px; padding-top: 14px; border-top: 1px solid var(--line); font-family: "Manrope", sans-serif; font-weight: 800; font-size: 1.1rem; color: var(--navy); }
+.quote-doc .approve-actions { border-top: 0; padding-top: 22px; }
