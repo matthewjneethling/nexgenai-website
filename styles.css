@@ -712,3 +712,5 @@ p, li, .lead { text-wrap: pretty; }
 .gain-card .ticks li { font-size: 1.02rem; color: var(--navy); font-weight: 600; margin: 12px 0; }
 /* Step cards: service name as the heading, the plain line under it */
 .step-card .step-name { color: var(--ink-soft); font-weight: 600; font-size: 1rem; margin-top: 6px; }
+/* Future projects card under the three steps */
+.future-card { margin-top: 24px; }
