@@ -776,3 +776,18 @@ p, li, .lead { text-wrap: pretty; }
   .gain-card h3 { font-size: 1.35rem; }
   .step-card h3 { font-size: 1.2rem; }
 }
+
+/* FAQs page (18 Dec 2026): navy title band, tighter spacing */
+.page-hero-navy { background: var(--navy); border-bottom: 0; padding: 72px 0 48px; }
+.page-hero-navy h1 { color: #fff; }
+.page-hero-navy .lead { color: #c9d3e6; }
+.page-hero-navy .eyebrow { color: var(--gold); }
+.faq-section { padding: 56px 0 24px; }
+.faq-cta { padding: 40px 0 72px; }
+@media (max-width: 720px) {
+  .page-hero-navy { padding: 52px 0 36px; }
+  .faq-section { padding: 36px 0 16px; }
+  .faq-cta { padding: 28px 0 52px; }
+}
+.contact-section { padding: 72px 0 24px; }
+@media (max-width: 720px) { .contact-section { padding: 44px 0 12px; } }
