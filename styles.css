@@ -803,3 +803,8 @@ section { padding: 72px 0; }
   .page-hero, .page-hero-navy { padding: 52px 0 36px; }
   .hero-split { padding: 40px 0 52px; }
 }
+
+/* FAQ answer with bullets (18 Dec 2026) */
+.faq .faq-ticks { margin: 10px 0 4px; }
+.faq .faq-ticks li { margin: 8px 0; color: var(--ink-soft); }
+.faq .faq-ticks strong { color: var(--navy); }
