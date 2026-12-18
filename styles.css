@@ -808,3 +808,10 @@ section { padding: 72px 0; }
 .faq .faq-ticks { margin: 10px 0 4px; }
 .faq .faq-ticks li { margin: 8px 0; color: var(--ink-soft); }
 .faq .faq-ticks strong { color: var(--navy); }
+
+/* Contact cards (18 Dec 2026): white with a gold top line, like the step cards, so the page is not all navy */
+.contact-card { background: #fff; border: 1px solid var(--line); border-top: 3px solid var(--gold); }
+.contact-card .label { color: #8C6D12; }
+.contact-card .value { color: var(--navy); }
+.contact-card .hint { color: var(--accent); }
+.contact-card:hover { border-color: var(--line); border-top-color: var(--gold); box-shadow: 0 10px 24px -14px rgba(11,31,58,.35); }
