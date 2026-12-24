@@ -138,7 +138,7 @@ section { padding: 96px 0; }
 .faq summary { cursor: pointer; font-weight: 600; font-size: 1.05rem; list-style: none; display: flex; justify-content: space-between; gap: 16px; }
 .faq summary::after { content: "+"; color: var(--accent); font-size: 1.4rem; line-height: 1; }
 .faq details[open] summary::after { content: "–"; }
-.faq details p { margin-top: 12px; color: var(--ink-soft); max-width: 760px; }
+.faq details p { margin-top: 12px; color: var(--ink-soft); max-width: none; }
 
 /* About */
 .portrait {
@@ -553,7 +553,7 @@ a:focus-visible, button:focus-visible, summary:focus-visible { outline: 2px soli
 /* White sections: blue road dots stay, cards keep a navy heading */
 .card h3 { color: var(--navy); }
 .card { border-top: 3px solid transparent; }
-.industry-card { border-top-color: var(--gold); }
+.industry-card, .tool-card { border-top-color: var(--gold); }
 /* Report example */
 .report-mock .rm-title { color: var(--navy); }
 .report-mock .rm-title::after { content: ""; display: block; width: 40px; height: 2px; background: var(--gold); margin-top: 10px; }
@@ -611,10 +611,6 @@ a:focus-visible, button:focus-visible, summary:focus-visible { outline: 2px soli
 .section-soft .split h2 { color: #fff; }
 
 /* ===== 17 Dec 2026 v3 homepage: built from Matthew's list ===== */
-.hero-split { padding: 104px 0 96px; }
-.hero-split .split { grid-template-columns: 1.15fr 0.85fr; gap: 56px; align-items: center; }
-.hero-split h1 { font-size: clamp(2.2rem, 4.4vw, 3.4rem); max-width: 620px; }
-.hero-split .lead { max-width: 560px; }
 .approve-mock, .gain-mock { box-shadow: 0 24px 48px -28px rgba(11,31,58,.45); }
 /* Four-step flow in one row */
 .flow-row { list-style: none; display: grid; grid-template-columns: repeat(4, 1fr); gap: 32px; position: relative; }
@@ -631,72 +627,25 @@ a:focus-visible, button:focus-visible, summary:focus-visible { outline: 2px soli
 .step-name { color: var(--accent); font-weight: 600; font-size: 0.92rem; margin-top: 4px; }
 .step-card .ticks li { font-size: 0.95rem; }
 /* Contractor types */
-.type-card { padding: 22px 24px; border-left: 3px solid var(--gold); }
+.type-card { padding: 22px 24px; border-top: 1px solid var(--line); border-left: 3px solid var(--gold); }
 .type-card h3 { font-size: 1.05rem; }
 /* Tool cards: three each */
 .tool-card .tool-list li { margin: 6px 0; }
 @media (max-width: 960px) {
-  .hero-split .split { grid-template-columns: 1fr; gap: 48px; }
   .flow-row { grid-template-columns: 1fr 1fr; gap: 28px; }
   .flow-row::before { display: none; }
 }
 @media (max-width: 560px) { .flow-row { grid-template-columns: 1fr; } }
 /* Hero quote document (17 Dec 2026) */
-.quote-doc { background: #fff; border: 1px solid var(--line); border-top: 4px solid var(--navy); border-radius: var(--radius); padding: 28px; box-shadow: 0 24px 48px -28px rgba(11,31,58,.45); font-size: 0.92rem; }
-.qd-head { display: flex; justify-content: space-between; align-items: flex-start; gap: 12px; }
-.qd-title { font-family: "Manrope", sans-serif; font-weight: 800; font-size: 1.3rem; color: var(--navy); letter-spacing: 0.02em; text-transform: uppercase; }
-.qd-no { color: var(--muted); font-size: 0.8rem; margin-top: 2px; }
-.qd-badge { font-size: 0.75rem; font-weight: 700; color: var(--navy); background: #f7efd2; border: 1px solid var(--gold); padding: 4px 10px; border-radius: 99px; white-space: nowrap; }
-.qd-job { margin: 20px 0 8px; padding-top: 16px; border-top: 2px solid var(--gold); }
-.qd-job b { display: block; color: var(--navy); }
-.qd-job small { color: var(--muted); }
-.qd-lines { width: 100%; border-collapse: collapse; margin-top: 8px; }
-.qd-lines td { padding: 9px 0; border-bottom: 1px solid var(--line); color: var(--ink-soft); }
-.qd-lines td:last-child { text-align: right; white-space: nowrap; color: var(--navy); font-variant-numeric: tabular-nums; }
-.qd-total td { border-bottom: 0; padding-top: 12px; font-weight: 800; color: var(--navy) !important; font-size: 1rem; }
-.qd-note { color: var(--muted); font-size: 0.8rem; margin: 10px 0 16px; }
-.quote-doc .approve-actions { border-top: 1px solid var(--line); }
 /* Quote v2: headings, columns and groups */
-.qd-meta { margin: 18px 0 6px; padding-top: 14px; border-top: 2px solid var(--gold); display: grid; gap: 6px; }
-.qd-meta div { display: grid; grid-template-columns: 64px 1fr; gap: 10px; }
-.qd-meta dt { font-size: 0.72rem; font-weight: 700; letter-spacing: 0.08em; text-transform: uppercase; color: var(--gold-text); padding-top: 2px; }
-.qd-meta dd { color: var(--navy); font-weight: 600; }
-.qd-lines thead th { font-size: 0.72rem; font-weight: 700; letter-spacing: 0.08em; text-transform: uppercase; color: #fff; background: var(--navy); padding: 8px 10px; text-align: left; }
-.qd-lines thead th:nth-child(2), .qd-lines td:nth-child(2) { text-align: center; width: 48px; }
-.qd-lines thead th:last-child { text-align: right; }
-.qd-lines td { padding: 8px 10px; }
-.qd-lines .qd-group td { background: var(--tint); color: var(--navy); font-weight: 700; font-size: 0.8rem; padding: 6px 10px; text-align: left !important; }
-.qd-lines tfoot td { border-top: 2px solid var(--navy); }
-.qd-lines .qd-total td:first-child { text-align: left; }
 /* Quote v3: clean, label above value, no lines (17 Dec 2026) */
-.quote-doc { border-top: 1px solid var(--line); padding: 32px; }
-.quote-doc .qd-head { margin-bottom: 8px; }
-.qd-block { margin-top: 18px; }
-.qd-label { font-size: 0.72rem; font-weight: 700; letter-spacing: 0.1em; text-transform: uppercase; color: var(--gold-text); margin-bottom: 4px; }
-.qd-value { color: var(--navy); font-weight: 600; }
-.qd-item { display: flex; justify-content: space-between; gap: 16px; color: var(--ink-soft); padding: 2px 0; }
-.qd-item span:last-child, .qd-sum span:last-child { font-variant-numeric: tabular-nums; white-space: nowrap; color: var(--navy); }
-.qd-sum { display: flex; justify-content: space-between; margin-top: 22px; padding-top: 14px; border-top: 1px solid var(--line); font-family: "Manrope", sans-serif; font-weight: 800; font-size: 1.1rem; color: var(--navy); }
-.quote-doc .approve-actions { border-top: 0; padding-top: 22px; }
 /* Quote v4: rounded blocks (17 Dec 2026) */
-.quote-doc { padding: 20px; }
-.quote-doc .qd-head { background: var(--navy); border-radius: 12px; padding: 18px 20px; margin-bottom: 0; align-items: center; }
-.quote-doc .qd-title { color: #fff; }
-.quote-doc .qd-no { color: #c9d3e6; }
-.quote-doc .qd-badge { background: rgba(201,162,39,.16); color: #f3dc8a; border-color: var(--gold); }
-.qd-block { margin-top: 10px; background: var(--tint); border-radius: 12px; padding: 12px 16px; }
-.qd-sum { margin-top: 16px; padding: 14px 16px 0; }
-.quote-doc .approve-actions { padding: 18px 16px 4px; }
 /* Quote: every item in the same font and colour as Client and Job */
-.qd-item { color: var(--navy); font-weight: 600; }
-.quote-intro { font-size: 0.85rem; font-weight: 700; letter-spacing: 0.06em; text-transform: uppercase; color: var(--gold-text); margin: 0 0 12px 4px; }
 /* Even line breaks everywhere (17 Dec 2026) */
 h1, h2, h3, .eyebrow, .quote-intro, .phase-label h3, .cta-band h2 { text-wrap: balance; }
 p, li, .lead { text-wrap: pretty; }
 .hero h1 em { display: block; }
-.quote-intro { letter-spacing: 0.04em; font-size: 0.8rem; }
 /* Keep the headline's two parts and the quote intro on one line each where there is room */
-.hero-split h1 { font-size: clamp(2rem, 3.7vw, 3.1rem); }
 @media (min-width: 561px) { .hero h1 em { white-space: nowrap; } }
 @media (min-width: 961px) { .quote-intro { white-space: nowrap; font-size: 0.74rem; letter-spacing: 0.03em; } }
 @media (max-width: 560px) { .hero-split h1 { font-size: 1.72rem; } .hero h1 em { white-space: nowrap; } }
@@ -729,7 +678,8 @@ p, li, .lead { text-wrap: pretty; }
 /* Booking page v3: points as a strip, calendar centred (18 Dec 2026) */
 .book-v3 .cover-strip { margin-bottom: 40px; }
 .cover-card { padding: 20px 22px; border-top: 3px solid var(--gold); }
-.cover-card p { margin-top: 8px; color: var(--navy); font-weight: 600; font-size: 0.95rem; line-height: 1.5; }
+.cover-card h3 { margin: 8px 0 6px; font-size: 1.1rem; }
+.cover-card p { font-size: 0.95rem; line-height: 1.5; }
 .book-v3 .calendly-slot { max-width: 760px; margin: 0 auto; }
 .book-v3 .calendly-inline-widget { height: 700px; }
 .book-v3 .book-note, .book-v3 .calendly-alt { text-align: center; max-width: 640px; margin-left: auto; margin-right: auto; }
@@ -741,13 +691,6 @@ p, li, .lead { text-wrap: pretty; }
 /* Page tops: the line under the heading as wide as the heading (18 Dec 2026) */
 .page-hero p.lead { max-width: none; }
 /* Hero sits higher so the whole quote is in view on load (18 Dec 2026) */
-.hero-split { padding: 44px 0 80px; }
-.quote-doc { padding: 18px; }
-.quote-doc .qd-head { padding: 14px 18px; }
-.qd-block { margin-top: 8px; padding: 10px 16px; }
-.qd-sum { margin-top: 12px; padding-top: 12px; }
-.quote-doc .approve-actions { padding: 14px 16px 2px; }
-.quote-intro { margin-bottom: 10px; }
 @media (max-width: 960px) { .hero-split { padding: 48px 0 72px; } }
 
 /* ===== Phone polish (18 Dec 2026) — phones only, desktop unchanged ===== */
@@ -796,12 +739,10 @@ p, li, .lead { text-wrap: pretty; }
 section { padding: 72px 0; }
 .section-head { margin-bottom: 40px; }
 .page-hero, .page-hero-navy { padding: 72px 0 48px; }
-.hero-split { padding: 44px 0 64px; }
 @media (max-width: 720px) {
   section { padding: 48px 0; }
   .section-head { margin-bottom: 28px; }
   .page-hero, .page-hero-navy { padding: 52px 0 36px; }
-  .hero-split { padding: 40px 0 52px; }
 }
 
 /* FAQ answer with bullets (18 Dec 2026) */
@@ -815,3 +756,68 @@ section { padding: 72px 0; }
 .contact-card .value { color: var(--navy); }
 .contact-card .hint { color: var(--accent); }
 .contact-card:hover { border-color: var(--line); border-top-color: var(--gold); box-shadow: 0 10px 24px -14px rgba(11,31,58,.35); }
+
+/* Final sweep, 24 Dec 2026: tablets get the phone menu (the links no longer fit), a third card fills its row,
+   booking cards are spaced like the others, and the menu button is a full 44px tap target */
+.nav-toggle { min-width: 44px; min-height: 44px; }
+@media (max-width: 960px) {
+  .nav-toggle { display: block; }
+  .site-header .nav-links {
+    display: none; position: absolute; top: 72px; left: 0; right: 0; flex-direction: column; align-items: flex-start;
+    gap: 0; background: var(--navy); border-bottom: 1px solid var(--navy-line); padding: 8px 24px 20px;
+  }
+  .site-header .nav-links.open { display: flex; }
+  .site-header .nav-links li { width: 100%; }
+  .site-header .nav-links a { display: block; padding: 12px 0; font-size: 1.05rem; }
+  .site-header .nav-links a.active:not(.btn) { box-shadow: none; color: var(--gold); }
+  .site-header .nav-links .btn { margin-top: 8px; text-align: center; width: 100%; padding: 14px; }
+}
+@media (min-width: 721px) and (max-width: 960px) {
+  .grid-3:not(.contact-grid) > :nth-child(3):last-child, .step-cards > :nth-child(3) { grid-column: 1 / -1; }
+}
+@media (max-width: 720px) {
+  .site-header .nav-links { padding: 8px 16px 20px; }
+  .book-v3 .cover-strip { gap: 20px; }
+}
+@media (max-width: 960px) { .faq summary { padding: 11px 0; margin: -11px 0; } }  /* larger tap area, same look */
+
+/* One banner height on every page, taken from the About page (24 Dec 2026).
+   The three long headings or lines are a little smaller, so that they fit in the same height */
+.page-hero { box-sizing: border-box; min-height: calc(232.5px + 1.15 * clamp(2.3rem, 5.2vw, 3.8rem)); }
+.hero-industries h1 { font-size: clamp(2.3rem, 5.2vw, 3.7rem); }
+.hero-booked h1 { font-size: min(2.85rem, 4vw); }
+.hero-book p.lead { font-size: min(1.15rem, 1.65vw); }
+@media (max-width: 960px) {
+  .page-hero { min-height: calc(254.5px + 1.15 * clamp(2.3rem, 5.2vw, 3.8rem)); }
+  .hero-book p.lead { font-size: 1rem; }
+}
+@media (max-width: 720px) {
+  .page-hero { min-height: 303px; }
+  .page-hero h1 { font-size: 2rem; }
+  .hero-industries h1 { font-size: 2rem; }
+  .hero-book h1 { font-size: 1.75rem; }
+  .hero-booked h1 { font-size: 1.55rem; }
+}
+@media (max-width: 360px) {
+  .page-hero { min-height: 322px; }
+  .page-hero h1 { font-size: 1.7rem; }
+  .hero-book h1 { font-size: 1.5rem; }
+  .hero-booked h1 { font-size: 1.3rem; }
+}
+@media (max-width: 374px), (min-width: 721px) and (max-width: 767px) { .page-hero p.lead { font-size: 1.05rem; } .hero-book p.lead { font-size: 1rem; } }
+
+/* Homepage top without the example quote (24 Dec 2026): the three words on one line,
+   and the first sentence exactly as wide as the words (heading size = 3.05 x text size) */
+.hero-wide { padding: 104px 0 104px; }
+.hero-wide h1 { font-size: min(3.8rem, 7.8vw); max-width: none; white-space: nowrap; }
+.hero-wide h1 em { display: inline; }
+.hero-wide p.lead { max-width: none; font-size: min(1.245rem, 2.557vw); line-height: 1.6; margin-top: 24px; }
+.hero-wide p.lead span { display: block; }
+.hero-wide .btn-row { margin-top: 36px; }
+.hero-wide .hero-note { margin-top: 26px; }
+@media (max-width: 720px) {
+  .hero-wide { padding: 64px 0 64px; }
+  .hero-wide p.lead { font-size: 1.15rem; line-height: 1.6; margin-top: 18px; }
+  .hero-wide p.lead span + span { margin-top: 10px; }
+  .hero-wide .btn-row { margin-top: 28px; }
+}

@@ -34,6 +34,14 @@ document.addEventListener("DOMContentLoaded", () => {
     s.src = "https://assets.calendly.com/assets/external/widget.js";
     s.async = true;
     document.body.appendChild(s);
+
+    // As soon as Calendly confirms a booking, open the post-booking page.
+    // Only messages from Calendly itself count, and nothing personal is passed on.
+    window.addEventListener("message", (e) => {
+      if (e.origin !== "https://calendly.com") return;
+      if (!e.data || e.data.event !== "calendly.event_scheduled") return;
+      window.location.assign("booked.html");
+    });
   }
 
   // Gentle fade-in as each section scrolls into view (Emil Kowalski: ease-out, short, once).
